@@ -1,5 +1,6 @@
 {
   "show_notifications": true,
+  "lock_sim_settings": true,
   "allowed_apps": [
     "com.waze",
     "com.google.android.apps.maps",
