@@ -19,11 +19,20 @@
   "install_apps": [
     {
       "package": "com.whatsapp.w4b",
-      "url": "https://github.com/mohamadkousa87/reef-kiosk-releases/releases/download/apps-v1/whatsapp_business.apk"
+      "urls": [
+        "https://github.com/mohamadkousa87/reef-kiosk-releases/releases/download/apps-v1/wa_base.apk",
+        "https://github.com/mohamadkousa87/reef-kiosk-releases/releases/download/apps-v1/wa_arm64_v8a.apk",
+        "https://github.com/mohamadkousa87/reef-kiosk-releases/releases/download/apps-v1/wa_xxhdpi.apk"
+      ]
     },
     {
       "package": "com.waze",
-      "url": "https://github.com/mohamadkousa87/reef-kiosk-releases/releases/download/apps-v1/Waze.apk"
+      "urls": [
+        "https://github.com/mohamadkousa87/reef-kiosk-releases/releases/download/apps-v1/wz_base.apk",
+        "https://github.com/mohamadkousa87/reef-kiosk-releases/releases/download/apps-v1/wz_ar.apk",
+        "https://github.com/mohamadkousa87/reef-kiosk-releases/releases/download/apps-v1/wz_arm64_v8a.apk",
+        "https://github.com/mohamadkousa87/reef-kiosk-releases/releases/download/apps-v1/wz_xxhdpi.apk"
+      ]
     }
   ]
 }
