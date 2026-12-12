@@ -2,14 +2,14 @@
   "show_notifications": true,
   "lock_sim_settings": true,
   "allowed_apps": [
-    "net.reefbread.fieldfeed",
+    "net.reefbread.mmsvisits",
     "com.waze",
     "com.google.android.apps.maps",
     "com.whatsapp.w4b",
     "@sms"
   ],
   "required_apps": [
-    "net.reefbread.fieldfeed",
+    "net.reefbread.mmsvisits",
     "com.waze",
     "com.whatsapp.w4b"
   ],
@@ -20,8 +20,8 @@
   },
   "install_apps": [
     {
-      "package": "net.reefbread.fieldfeed",
-      "url": "https://github.com/mohamadkousa87/reef-kiosk-releases/releases/download/apps-v1/reef_field.apk"
+      "package": "net.reefbread.mmsvisits",
+      "url": "https://github.com/mohamadkousa87/reef-kiosk-releases/releases/download/apps-v1/reef_visits.apk"
     },
     {
       "package": "com.whatsapp.w4b",
