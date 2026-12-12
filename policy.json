@@ -2,12 +2,14 @@
   "show_notifications": true,
   "lock_sim_settings": true,
   "allowed_apps": [
+    "net.reefbread.fieldfeed",
     "com.waze",
     "com.google.android.apps.maps",
     "com.whatsapp.w4b",
     "@sms"
   ],
   "required_apps": [
+    "net.reefbread.fieldfeed",
     "com.waze",
     "com.whatsapp.w4b"
   ],
@@ -17,6 +19,10 @@
     "com.whatsapp.w4b": ["CAMERA", "RECORD_AUDIO", "READ_CONTACTS", "WRITE_CONTACTS", "POST_NOTIFICATIONS", "READ_MEDIA_IMAGES", "READ_MEDIA_VIDEO"]
   },
   "install_apps": [
+    {
+      "package": "net.reefbread.fieldfeed",
+      "url": "https://github.com/mohamadkousa87/reef-kiosk-releases/releases/download/apps-v1/reef_field.apk"
+    },
     {
       "package": "com.whatsapp.w4b",
       "urls": [
