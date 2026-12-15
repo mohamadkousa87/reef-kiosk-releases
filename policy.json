@@ -1,7 +1,7 @@
 {
   "show_notifications": true,
   "lock_sim_settings": true,
-  "lock_location_settings": false,
+  "lock_location_settings": true,
   "allowed_apps": [
     "net.reefbread.mmsvisits",
     "com.waze",
