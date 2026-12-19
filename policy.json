@@ -7,7 +7,15 @@
     "com.waze",
     "com.google.android.apps.maps",
     "com.whatsapp.w4b",
+    "com.android.chrome",
     "@sms"
+  ],
+  "browser_package": "com.android.chrome",
+  "browser_allowed_domains": [
+    "reefbread.net",
+    "reefdxb.com",
+    "maps.google.com",
+    "goo.gl"
   ],
   "required_apps": [
     "net.reefbread.mmsvisits",
